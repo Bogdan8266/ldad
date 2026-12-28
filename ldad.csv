@@ -1,0 +1,11 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"BT1";"BatteryHolder_Multicomp_BC-2001_1x2032";1;"Battery";;;
+2;"C1, C3";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";2;"0.1u";;;
+3;"C2";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";1;"47u";;;
+4;"C4";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";1;"10u";;;
+5;"D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30";"LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder";30;"LED";;;
+6;"R1, R2, R3, R4, R5, R6";"R_0805_2012Metric_Pad1.20x1.40mm_HandSolder";6;"100R";;;
+7;"R7, R8";"R_0805_2012Metric_Pad1.20x1.40mm_HandSolder";2;"10K";;;
+8;"TP1, TP2, TP3";"TestPoint_Pad_D1.5mm";3;"TestPoint";;;
+9;"U1";"SOIC-20W_7.5x12.8mm_P1.27mm";1;"ATtiny1616-S";;;
+10;"U2";"LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y";1;"LIS3DH";;;
