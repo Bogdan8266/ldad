@@ -10,7 +10,7 @@ A heart-shaped interactive PCB gift built around an **ATtiny1616** microcontroll
 
 The board uses **JLCPCB multi-color UV silkscreen** exported directly from KiCad using [kicad-jlc-colorful-silkscreen](https://github.com/Bogdan8266/kicad-jlc-colorful-silkscreen), without rebuilding the layout in EasyEDA.
 
-![ldad front view](pics/photo_1_2026-12-21_20-37-14.jpg)
+![ldad front view](pics/photo_1_2026-12-21_20-37-144.jpg)
 
 ---
 
